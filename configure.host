@@ -261,6 +261,11 @@ case "${host}" in
 	TARGET=XTENSA; TARGETDIR=xtensa
 	SOURCES="ffi.c sysv.S"
 	;;
+
+  e2k*-*)
+	TARGET=E2K; TARGETDIR=e2k
+	SOURCES="ffi.c"
+	;;
 esac
 
 # ... but some of the cases above share configury.

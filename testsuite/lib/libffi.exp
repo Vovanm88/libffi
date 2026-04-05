@@ -652,6 +652,13 @@ if { [info procs saved-dg-test] == [list] } {
     }
 }
 
+if { [istarget "e2k-*-*"] } {
+    # --print-multi-lib option not unsupported
+    proc get_multilibs { args } {
+        return ""
+    }
+}
+
 # Local Variables:
 # tcl-indent-level:4
 # End:
